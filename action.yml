@@ -1,0 +1,14 @@
+name: 'API Breaking-Change & Webhook Canary'
+description: 'Validates OpenAPI schemas and third-party webhook contracts in GitHub Actions before breaking production.'
+author: 'Ricardo-BR-IT'
+branding:
+  icon: 'zap'
+  color: 'purple'
+inputs:
+  target_payload:
+    description: 'JSON or URL payload to process'
+    required: false
+    default: '{}'
+runs:
+  using: 'node20'
+  main: 'index.js'

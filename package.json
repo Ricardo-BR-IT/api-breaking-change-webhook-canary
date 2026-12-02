@@ -1,0 +1,10 @@
+{
+  "name": "@ricardo-br-it/api-breaking-change-webhook-canary",
+  "version": "1.0.0",
+  "description": "Validates OpenAPI schemas and third-party webhook contracts in GitHub Actions before breaking production.",
+  "main": "index.js",
+  "bin": {
+    "api-breaking-change-webhook-canary": "./index.js"
+  },
+  "license": "MIT"
+}
